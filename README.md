@@ -25,7 +25,15 @@
 
 プラグインを導入すると、ツバイソ・ナレッジのコネクタ（`tsubaiso-knowledge`）が、Claudeのコネクタの一覧に表示されます。コネクタを接続すると、AIが、社内でAIエージェントを使うときの統制の進め方などの記事を検索して参照します。接続は、利用者ごとに、GoogleまたはMicrosoftのアカウントでサインインして行います。コネクタの接続は任意です。接続しない場合も、AIはスキルに従って作業を進めます。
 
-プラグインは、外部と通信するプログラムを含みません。会社の設定・個人の設定のファイルや作業中の文書を、プラグインがそのまま当社へ送信することはありません。コネクタを接続した場合は、コネクタへのサインインに使用したアカウントの情報と、ツバイソ・ナレッジの記事を検索するためにAIが作成した検索語が、当社へ送信されます。検索語には、依頼の内容、作業中の文書、会社の設定・個人の設定に記載された語が含まれることがあります。
+プラグインは、外部と通信するプログラムを含みません。会社の設定・個人の設定のファイルや作業中の文書を、プラグインがそのまま当社へ送信することはありません。コネクタを接続した場合に、当社へ送信される情報と、当社のサーバーに記録される情報は、次のとおりです。
+
+| 情報 | 当社への送信 | 当社のサーバーへの記録 |
+|---|---|---|
+| コネクタへのサインインに使用したアカウントの情報 | 送信されます | 記録されます |
+| ツバイソ・ナレッジの記事を検索するためにAIが作成した検索語 | 送信されます | 記録されません |
+| AIが取得する記事のファイル名 | 送信されます | 記録されます |
+
+検索語には、依頼の内容、作業中の文書、会社の設定・個人の設定に記載された語が含まれることがあります。
 
 ## 個人情報の取り扱い
 
@@ -41,4 +49,4 @@
 
 ## Overview (English)
 
-`tsubaiso-ai-work-basics` is a Claude plugin provided by TSUBAISO, Inc. Its skills, written in Japanese, guide the AI through business work: before starting, the AI presents the purpose, scope and completion criteria of the task and asks for confirmation; it keeps a plan, a progress list and a handoff record for each task; and it shows the full text of any email, chat post or write to a business system and obtains the user's approval before executing it. With the Tsubaiso Knowledge connector connected, the AI also searches and refers to its articles, such as how to govern the use of AI agents in a company. The plugin contains no program that communicates externally. If the user connects the Tsubaiso Knowledge connector, the account used to sign in, the search terms the AI creates, and the file names of the articles it fetches are sent to TSUBAISO and recorded on its server. Privacy policy: https://tsubaiso.jp/company/policy.html (Japanese). Contact, including security concerns: https://tsubaiso.jp/contact/ (Japanese). Terms of use: [LICENSE.md](LICENSE.md).
+`tsubaiso-ai-work-basics` is a Claude plugin provided by TSUBAISO, Inc. Its skills, written in Japanese, guide the AI through business work: before starting, the AI presents the purpose, scope and completion criteria of the task and asks for confirmation; it keeps a plan, a progress list and a handoff record for each task; and it shows the full text of any email, chat post or write to a business system and obtains the user's approval before executing it. With the Tsubaiso Knowledge connector connected, the AI also searches and refers to its articles, such as how to govern the use of AI agents in a company. The plugin contains no program that communicates externally. If the user connects the Tsubaiso Knowledge connector, the account used to sign in, the search terms the AI creates, and the file names of the articles it fetches are sent to TSUBAISO. The search terms may include words from the user's request, the documents being worked on, or the company and personal settings. TSUBAISO's server records the account and the file names of the fetched articles, but not the search terms. Privacy policy: https://tsubaiso.jp/company/policy.html (Japanese). Contact, including security concerns: https://tsubaiso.jp/contact/ (Japanese). Terms of use: [LICENSE.md](LICENSE.md). Use of Tsubaiso Knowledge is subject to the Tsubaiso Service Terms of Use: https://tsubaiso.jp/about_tsubaiso/terms-of-service.html (Japanese).
