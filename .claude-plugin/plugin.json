@@ -1,12 +1,12 @@
 {
   "name": "tsubaiso-ai-work-basics",
-  "version": "0.1.2",
-  "description": "ツバイソのAIエージェント業務の基本 — AIエージェントが業務を進めるときの作法（範囲の確定と承認、作業の記録と引き継ぎ、外部への送信と投稿、文書の点検、定型作業の自動化と定期実行、AIの操作の記録の点検）のスキルと、会社の設定・個人の設定のひな形です。",
+  "version": "0.2.0",
+  "description": "ツバイソのAIエージェント業務の基本 — AIエージェントが業務を進めるときの作法（範囲の確定と承認、作業の記録と引き継ぎ、外部への送信と投稿、文書の点検、定型作業の自動化と定期実行、AIの操作の記録の点検）のスキル、Salesforceの営業管理と社内でAIを使うときの統制の手順をツバイソ・ナレッジの記事から取得するスキル、会社の設定・個人の設定のひな形です。",
   "author": { "name": "TSUBAISO, Inc." },
   "repository": "https://github.com/tsubaiso/tsubaiso-ai-work-basics",
   "license": "SEE LICENSE IN LICENSE.md",
   "privacyPolicyUrl": "https://tsubaiso.jp/company/policy.html",
-  "keywords": ["tsubaiso", "ai-agent", "governance", "approval", "work-records"],
+  "keywords": ["tsubaiso", "ai-agent", "governance", "approval", "work-records", "salesforce"],
   "mcpServers": {
     "tsubaiso-knowledge": {
       "type": "http",
