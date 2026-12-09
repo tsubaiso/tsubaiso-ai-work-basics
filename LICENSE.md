@@ -1,4 +1,4 @@
-ツバイソのAIエージェント業務の基本 利用条件 / Terms of Use
+TIエージェントスキル 基本ルール 利用条件 / Terms of Use
 
 Copyright (c) 2026 TSUBAISO, Inc. All rights reserved.
 

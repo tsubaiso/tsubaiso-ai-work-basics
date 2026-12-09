@@ -1,7 +1,7 @@
 {
   "name": "tsubaiso-ai-work-basics",
   "owner": { "name": "TSUBAISO, Inc." },
-  "description": "ツバイソ株式会社が提供するプラグイン「ツバイソのAIエージェント業務の基本」を配布するマーケットプレイスです。",
+  "description": "ツバイソ株式会社が提供するプラグイン「TIエージェントスキル 基本ルール」を配布するマーケットプレイスです。",
   "plugins": [
     {
       "name": "tsubaiso-ai-work-basics",
