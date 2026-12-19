@@ -12,6 +12,7 @@ preferred_name: ""
 stakeholders: []
 work_records_dir: ""
 preferences: []
+connections: []
 ```
 
 ## キーの説明
@@ -23,6 +24,7 @@ preferences: []
 | `stakeholders` | 業務で文書を送る相手の名前・社内と社外の別・部署または役割 | 文書の宛先が社内か社外かを判断し、敬語の水準と主語の単位を決める（`document-review`） |
 | `work_records_dir` | 作業の記録を保存するフォルダ | 作業ごとのフォルダを、このフォルダの中に作成する（`work-records-and-handoff`） |
 | `preferences` | 利用者が決めた進め方（報告の書き方・言い換えの追加など） | 各スキルの作法とあわせて適用する |
+| `connections` | 利用者が自分で登録したコネクタのうち、名前から組織と環境（本番・サンドボックスなど）が分からないコネクタの名前・組織・環境 | 作業の接続先を決め、確定した接続先のほかの組織のコネクタを使わない（`work-process`。記事 `helpdesk/skill-procedure/ai-work-basics_work-process_connection-targets.md`） |
 
 記載の例を次に示す。
 
@@ -39,4 +41,8 @@ stakeholders:
 work_records_dir: "~/Documents/AIの作業"
 preferences:
   - "報告は、結論を先に書く"
+connections:
+  - connector: "Salesforce (2)"
+    organization: "株式会社サンプル"
+    environment: "サンドボックス"
 ```

@@ -14,6 +14,7 @@ post_channels: []
 send_destinations: []
 writing_style: ""
 prohibited_actions: []
+connections: []
 ```
 
 ## キーの説明
@@ -27,6 +28,7 @@ prohibited_actions: []
 | `send_destinations` | 用途ごとのメールの送付先（アドレス） | メールの送付先を、この値に従って決める（`sending-and-posting`） | 利用者に尋ねる |
 | `writing_style` | 文書の文体（です・ます調など）と、言い換えの追加・削除 | 他者が読む文書に、この文体を適用する（`document-review`） | 利用者に尋ねる |
 | `prohibited_actions` | AIに行わせない操作 | 範囲内の作業であっても、この操作は実行しない。送信・投稿の前に、その内容に、禁止事項に当たる内容が含まれないことを確かめる（`work-process`・`sending-and-posting`） | 同じ記事の節「任せる作業を決める」の推奨を元に、利用者が決める |
+| `connections` | 会社で登録したコネクタのうち、名前から組織と環境（本番・サンドボックスなど）が分からないコネクタの名前・組織・環境 | 作業の接続先を決め、確定した接続先のほかの組織のコネクタを使わない（`work-process`。記事 `helpdesk/skill-procedure/ai-work-basics_work-process_connection-targets.md`） | 利用者に尋ねる。コネクタの名前に組織と環境を含めて登録し直せば、記載は不要である |
 
 記載の例を次に示す。
 
@@ -50,13 +52,20 @@ writing_style: "です・ます調"
 prohibited_actions:
   - "顧客への直接の送信"
   - "業務システムのレコードの削除"
+connections:
+  - connector: "Salesforce"
+    organization: "株式会社サンプル"
+    environment: "本番"
+  - connector: "会計システム"
+    organization: "株式会社サンプル販売（子会社）"
+    environment: "本番"
 ```
 
 ## 値を記載する手順
 
 利用者が会社の設定の値の記載や変更を依頼したときは、次の順に進める。
 
-1. `company_name`・`submission_destinations`・`send_destinations`・`writing_style` は、利用者に値を尋ねる
+1. `company_name`・`submission_destinations`・`send_destinations`・`writing_style`・`connections` は、利用者に値を尋ねる
 2. `approvers`・`post_channels`・`prohibited_actions` は、会社の規程で決めた値があるかを利用者に尋ね、あればその値を記載する。決めた値が無いときは、上の表の「値の決め方」に挙げた記事の節を読み、その節の推奨を利用者に示す。値は利用者が決める
 3. 値を記載した `company-settings.md` の全文を利用者に示し、確認を得てから保存する。配布の前に、配布を受ける社員の範囲を利用者に確かめる
 
