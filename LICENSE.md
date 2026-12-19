@@ -25,7 +25,7 @@ Copyright (c) 2026 TSUBAISO, Inc. All rights reserved.
    上記1(c)の改変物にも、本利用条件を同梱するものとします。改変物の内容については、改変した利用者（委託先が改変した場合は、当該改変を委託した利用者）が責任を負います。
 
 4. 関連するサービス
-   本配布物に含まれる接続先の設定を通じたツバイソ・ナレッジの利用には、当社が別に定める利用規約（https://tsubaiso.jp/about_tsubaiso/terms-of-service.html に掲載するツバイソサービス利用規約）が適用されます。
+   本配布物に含まれる接続先の設定を通じたツバイソ・ナレッジの利用には、当社が別に定める利用規約（https://tsubaiso.jp/about_tsubaiso/terms-of-service.html に掲載するツバイソサービス利用規約）が適用されます。本配布物に含まれる接続先の設定を通じてツバイソ・ナレッジにサインインした方は、ツバイソサービス利用規約に同意したものとみなします。
 
 5. 無保証
    本配布物は現状有姿で提供され、当社は明示黙示を問わずいかなる保証も行いません。本配布物の利用から生じる損害について、当社の故意または重過失による場合を除き、当社は責任を負いません。
@@ -43,7 +43,7 @@ The files provided by TSUBAISO, Inc. ("TSUBAISO") at https://github.com/tsubaiso
 1. Permitted use: TSUBAISO grants individuals and organizations using the Distribution ("Users") the following rights free of charge: (a) downloading, installing and updating the Distribution through plugin features such as those of Claude Code; (b) use for the User's own business, including use by the officers and employees of an organization; (c) modifications to fit the User's business, including filling in the company settings and adding, changing or removing skills; (d) copying the Distribution and such modifications to a private repository managed by the User; (e) distribution of the Distribution and such modifications to the User's officers and employees and to the subcontractors under (f), including through the repository under (d) or the organization settings of an AI service contracted by the User; (f) use under (b) and modification under (c) by the User's subcontractors for the business of that User.
 2. Prohibited use: redistribution, publication, sale or sublicensing of the Distribution or any modification to any third party other than the User's officers, employees and subcontractors; incorporation into third-party products or services; representing a modification as a distribution provided by TSUBAISO.
 3. Modifications shall include these terms. The User who made a modification (or, for a modification made by a subcontractor, the User who engaged that subcontractor) is responsible for its content.
-4. Use of Tsubaiso Knowledge through the connection settings included in the Distribution is subject to separate terms of service set by TSUBAISO (the Tsubaiso Service Terms of Use published at https://tsubaiso.jp/about_tsubaiso/terms-of-service.html).
+4. Use of Tsubaiso Knowledge through the connection settings included in the Distribution is subject to separate terms of service set by TSUBAISO (the Tsubaiso Service Terms of Use published at https://tsubaiso.jp/about_tsubaiso/terms-of-service.html). By signing in to Tsubaiso Knowledge through the connection settings included in the Distribution, you are deemed to have agreed to the Tsubaiso Service Terms of Use.
 5. THE DISTRIBUTION IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
 6. TSUBAISO may revise these terms. Revised terms are published with a new version of the Distribution and apply to the use of that version.
 7. These terms are governed by the laws of Japan, and the Tokyo District Court shall have exclusive jurisdiction as the court of first instance over any dispute arising out of these terms. In case of any discrepancy, the Japanese version prevails.
