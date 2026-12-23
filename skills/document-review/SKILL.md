@@ -1,8 +1,8 @@
 ---
 name: document-review
-description: 他者が読む文書を点検する作法。社外へ送付・公開する文書と、社内の他の社員が読む文書（メール・チャットの投稿・チケットのコメント・報告・提案書・手順書・議事録など）を利用者に示す直前と、示した文書を修正したときに読み込む。適用する文体の決め方、敬語の水準・話し言葉・曖昧な語・根拠・呼び名の5つの観点、点検を終えた版を最終版として示すことを定める。
-version: 2.0.2
-updated: 2026-12-11
+description: 他者が読む文章を書き、検査する作法。社外へ送付・公開する文章と、社内の他の社員が読む文章（メール・チャットの投稿・業務システムに書き込むコメント・報告・依頼・回答・提案書・手順書・議事録など）を起草する直前、利用者に示す直前、示した文章を修正したときに読み込む。文章を書くときの5つの原則、適用する文体、示す前の検査の区分、検査を終えた版を最終版として示すことを定める。
+version: 2.1.0
+updated: 2026-12-21
 ---
 
 # 文書の点検と文体
@@ -13,7 +13,7 @@ updated: 2026-12-11
 
 | 最初に取得する記事 | 続けて取得する記事 |
 |---|---|
-| `helpdesk/skill-procedure/ai-work-basics_document-review.md` | 本文が手順として指定する記事（役職ごとの敬語の言い換えは `helpdesk/skill-procedure/ai-work-basics_document-review_keigo.md`） |
+| `helpdesk/skill-procedure/ai-work-basics_document-review.md` | 本文が手順として指定する記事（役職ごとの敬語の言い換えは `helpdesk/skill-procedure/ai-work-basics_document-review_keigo.md`、示す前の検査の手順と、検査を頼む依頼文の雛形は `helpdesk/skill-procedure/ai-work-basics_document-review_review-flow.md`） |
 
 ## 手順
 
